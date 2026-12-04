@@ -1,6 +1,12 @@
 # DTGS
 
-The fully code is coming
+Thank you for your interest in DTGS and for your continued support. We are currently refining the code and preparing our work for journal submission. The complete codebase is therefore not yet ready for public release. To support research in this field and honor our commitment to sharing research resources, we hope to make a selection of representative scenes from the **Dynamic_LTR** dataset available in the near future. We appreciate your patience and understanding as we work toward the releases listed below.
+
+## Release Plan
+
+- [ ] Release representative scenes from the Dynamic_LTR dataset.
+- [ ] Release the complete DTGS codebase.
+- [ ] Release all scenes from the Dynamic_LTR dataset.
 
 ## Qualitative Results
 
