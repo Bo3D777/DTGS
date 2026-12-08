@@ -1,10 +1,10 @@
 # DTGS
 
-Thank you for your interest in DTGS and for your continued support. We are currently refining the code and preparing our work for journal submission. The complete codebase is therefore not yet ready for public release. To support research in this field and honor our commitment to sharing research resources, we hope to make a selection of representative scenes from the **Dynamic_LTR** dataset available in the near future. We appreciate your patience and understanding as we work toward the releases listed below.
+Thank you for your interest in DTGS and for your continued support. On December 8, 2026, we released ten representative scenes (scene1–scene10) from the **Dynamic_LTR** dataset. We are currently refining the code and preparing our work for journal submission, so the complete codebase is not yet ready for public release. We appreciate your patience as we work toward the remaining releases listed below. For questions, please contact [21376049@buaa.edu.cn](mailto:21376049@buaa.edu.cn).
 
 ## Release Plan
 
-- [ ] Release representative scenes from the Dynamic_LTR dataset.
+- [x] Release representative scenes from the Dynamic_LTR dataset (scene1–scene10; completed December 8, 2026). [Download from Baidu Netdisk](https://pan.baidu.com/s/1x-GyRBHSNpt4bbNBhxixXQ?pwd=p8bx) (extraction code: `p8bx`).
 - [ ] Release the complete DTGS codebase.
 - [ ] Release all scenes from the Dynamic_LTR dataset.
 
