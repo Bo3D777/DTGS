@@ -5,7 +5,7 @@ Thank you for your interest in DTGS and for your continued support. On December 
 ## Release Plan
 
 - [x] Release representative scenes from the Dynamic_LTR dataset (scene1–scene10; completed December 8, 2026). [Download from Baidu Netdisk](https://pan.baidu.com/s/1x-GyRBHSNpt4bbNBhxixXQ?pwd=p8bx) (extraction code: `p8bx`).
-- [ ] Release the complete DTGS codebase.
+- [x] Release the complete DTGS codebase. (please contact [21376049@buaa.edu.cn](mailto:21376049@buaa.edu.cn) for the code)
 - [ ] Release all scenes from the Dynamic_LTR dataset.
 
 ## Qualitative Results
