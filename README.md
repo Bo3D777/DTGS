@@ -1,6 +1,6 @@
 # DTGS
 
-Thank you for your interest in DTGS and for your continued support. On December 8, 2026, we released ten representative scenes (scene1–scene10) from the **Dynamic_LTR** dataset. We are currently refining the code and preparing our work for journal submission, so the complete codebase is not yet ready for public release. We appreciate your patience as we work toward the remaining releases listed below. For questions, please contact [21376049@buaa.edu.cn](mailto:21376049@buaa.edu.cn).
+Thank you for your interest in DTGS and for your continued support. On December 8, 2026, we released ten representative scenes (scene1–scene10) from the **Dynamic_LTR** dataset. We are currently working to address the challenges of dynamic reconstruction under large viewpoint changes. We will post future updates in this repository. If you are interested in the current version of the DTGS code, please email [21376049@buaa.edu.cn](mailto:21376049@buaa.edu.cn) to request it.
 
 ## Release Plan
 
